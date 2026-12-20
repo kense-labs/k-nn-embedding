@@ -3,6 +3,6 @@
   "domain": "词表大小、令牌编号（含负号与越界）与嵌入维数共 24 组状态。",
   "mutant": [
     "    if token_id < 0 || token_id >= vocab {",
-    "    if token_id < 0 || token_id > vocab {"
+    "    if token_id <= 0 || token_id >= vocab {"
   ]
 }
