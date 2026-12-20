@@ -2,7 +2,7 @@ namespace nn_embedding;
 
 import std;
 import math;
-import .internal.core;
+import .internal.nn_embedding_core;
 
 struct EmbedVec {
     ok:   bool   = false,
@@ -29,6 +29,6 @@ fn lookup_vector(table: const f64[:], vocab: i64, dim: i64, token_id: i64) -> Em
     for d in 0..dim {
         out.vec[d] = table[token_id * dim + d];
     }
-    out.norm = core::vec_l2(out.vec[..], dim);
+    out.norm = nn_embedding_core::vec_l2(out.vec[..], dim);
     return out;
 }
