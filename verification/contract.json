@@ -1,0 +1,8 @@
+{
+  "scope": "词表嵌入矩阵查表算子，严格校验令牌编号处于 [0, vocab_size) 并返回对应向量与 L2 范数。",
+  "domain": "词表大小、令牌编号（含负号与越界）与嵌入维数共 24 组状态。",
+  "mutant": [
+    "    if token_id < 0 || token_id >= vocab {",
+    "    if token_id < 0 || token_id > vocab {"
+  ]
+}
