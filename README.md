@@ -1,6 +1,6 @@
 # k-nn-embedding
 
-K1714 · 嵌入查表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1714 · 嵌入查表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 词表嵌入矩阵查表算子，严格校验令牌编号处于 [0, vocab_size) 并返回对应向量与 L2 范数。
 
@@ -11,7 +11,7 @@ K1714 · 嵌入查表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_embedding;`：
 
 ```sh
-k add kense-labs/k-nn-embedding --version "^0.1.0"
+k add kense-labs/k-nn-embedding --version "^0.1.1"
 k lock
 k audit
 ```
