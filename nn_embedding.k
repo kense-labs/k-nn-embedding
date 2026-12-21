@@ -12,13 +12,13 @@ struct EmbedVec {
     vec:  f64[8] = [0.0; 8],
 }
 
-fn embedding_diagnostic(rc: i64) -> const u8[:] {
+inline fn embedding_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid vocab or embedding dimensions"; }
     return "token_id out of vocabulary bounds";
 }
 
-fn lookup_vector(table: const f64[:], vocab: i64, dim: i64, token_id: i64) -> EmbedVec {
+inline fn lookup_vector(table: const f64[:], vocab: i64, dim: i64, token_id: i64) -> EmbedVec {
     if vocab < 1 || dim < 1 || dim > 8 || table.len != vocab * dim {
         return EmbedVec { ok: false, rc: 1, .. };
     }
